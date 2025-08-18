@@ -5,7 +5,7 @@ from urllib.request import Request, build_opener
 
 from django.conf import settings
 
-from yandex_captcha.constants import DEFAULT_YANDEX_CAPTCHA_DOMAIN
+from django_yandex_captcha.constants import DEFAULT_YANDEX_CAPTCHA_DOMAIN
 
 
 @dataclass(frozen=True)

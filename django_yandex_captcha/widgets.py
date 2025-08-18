@@ -3,11 +3,11 @@ from urllib.parse import urlencode
 from django.conf import settings
 from django.forms.widgets import Widget
 
-from yandex_captcha.constants import DEFAULT_YANDEX_CAPTCHA_DOMAIN
+from django_yandex_captcha.constants import DEFAULT_YANDEX_CAPTCHA_DOMAIN
 
 
 class YandexCaptcha(Widget):
-    template_name = "yandex_captcha/widget.html"
+    template_name = "django_yandex_captcha/widget.html"
     yandex_captcha_response_name = "smart-token"
 
     def __init__(self, api_params=None, *args, **kwargs):

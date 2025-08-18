@@ -8,8 +8,8 @@ from django.core.exceptions import ValidationError
 from django.utils.translation import gettext_lazy as _
 from ipware import get_client_ip
 
-from yandex_captcha.client import validate
-from yandex_captcha.widgets import YandexCaptcha
+from django_yandex_captcha.client import validate
+from django_yandex_captcha.widgets import YandexCaptcha
 
 logger = logging.getLogger(__name__)
 
